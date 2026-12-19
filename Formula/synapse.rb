@@ -1,17 +1,17 @@
 class Synapse < Formula
   desc "Go-native code context engine for AI IDEs"
   homepage "https://github.com/keelwright-hq/synapse"
-  version "0.5.2"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/keelwright-hq/synapse/releases/download/v0.5.2/synapse-darwin-arm64.tar.gz"
-      sha256 "f8468d1cf2b486eb51ab1f3b4913967d457e4cbb1d6e066f311ad2f2628c0d4d"
+      url "https://github.com/keelwright-hq/synapse/releases/download/v0.6.0/synapse-darwin-arm64.tar.gz"
+      sha256 "3ee56d603030474c5ff21e4fd082ad7c7889857297a764321ef8269b55b3fd10"
     end
     on_intel do
-      url "https://github.com/keelwright-hq/synapse/releases/download/v0.5.2/synapse-darwin-amd64.tar.gz"
-      sha256 "cfe97c105254b8fe97903930a122c5e8bc3ad99d8aae43a45c3609a99f3deefe"
+      url "https://github.com/keelwright-hq/synapse/releases/download/v0.6.0/synapse-darwin-amd64.tar.gz"
+      sha256 "16e188a49edccbeab0c5b8ff383da82f4adb82c17cd715d5e140924fdcd0d145"
     end
   end
 
